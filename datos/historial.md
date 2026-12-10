@@ -61,7 +61,9 @@ ANTES DE ELEGIR TEMA: busca con grep por palabras clave y también en los nombre
 - 2026-12-07 y 2026-12-08 · sin vídeos (el entorno se perdió en mitad de la producción del 7-dic; la del 8-dic llegó con más de 24 h de retraso y no se hizo).
 - 2026-12-09 · 01_isla-antrax — Reino Unido contaminó esta isla con ántrax durante casi 50 años (Gruinard, 1942-1990; Porton Down; ovejas atadas junto a bombas; Operación Vegetariano; 1943, animales muertos en la costa y la tapadera del barco griego; Dark Harvest; formaldehído en 1986; segura en 1990; película desclasificada en 1997) — EXPEDIENTE 064 — estilo: fotos reales · desclasificado
 - 2026-12-09 · 02_papa-cadaver — En el año 897, un papa juzgó el cadáver de otro papa (Sínodo del Cadáver: Esteban VI y Formoso en Letrán; diácono; culpable; tres dedos; fosa común y Tíber; milagros; Esteban VI estrangulado en prisión; juicio anulado) — EXPEDIENTE 065 — estilo: fotos reales · CASO RARO
-(Siguiente número: 066)
+- 2026-12-10 · 01_espias-alaska — EE. UU. preparó a pescadores de Alaska para espiar a los soviéticos (Operación Washtub, FBI y OSI, 1951-1959; pescadores, pilotos, tramperos y mineros como «stay-behind agents»; código STAGE; depósitos ocultos; nunca activada; desclasificada en 2014) — EXPEDIENTE 066 — estilo: fotos reales · desclasificado
+- 2026-12-10 · 02_guerra-cerdo — EE. UU. y Reino Unido casi van a la guerra por un cerdo (Guerra del Cerdo, isla de San Juan, 1859: Lyman Cutlar, Compañía de la Bahía de Hudson, 64 y luego 461 soldados con 14 cañones frente a 5 buques y 2.140 hombres; el almirante se niega; 12 años de ocupación conjunta; arbitraje del káiser en 1872; la única baja fue el cerdo) — EXPEDIENTE 067 — estilo: fotos reales · CASO RARO
+(Siguiente número: 068)
 
 ## Métricas conocidas (Buffer, canal tictacurioso6, a 5-dic)
 Nyos 765 (4,9 s), Gran Hedor 757 (7,2 s), John Snow 729 (6,5 s), Altaussee 713 (8,1 s), Sea-Spray 627 (8,9 s), Carambolo 291 (10,2 s), Ricardo III 256 (10,0 s), Atocha 225 (5,4 s), Dama de Elche 217 (8,9 s), Goldsboro 1. Las visualizaciones casi no cambian después de 3-4 días.
@@ -84,9 +86,13 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 1. [HECHO 9-dic, 064] Isla Gruinard y el ántrax (Reino Unido, 1942-1990; película desclasificada en 1997).
 2. [HECHO 9-dic, 065] Sínodo del Cadáver (897): un papa juzgó el cadáver de otro (CASO RARO).
 3. Proyecto Pigeon / Orcon (palomas que guiaban bombas, 1943-1953): hay pocas fotos libres; buscar mejor antes.
-4. Operación Washtub (FBI, Alaska, red de espías civiles por si invadía la URSS; desclasificada en 2014).
+4. [HECHO 10-dic, 066] Operación Washtub (FBI, Alaska, red de espías civiles por si invadía la URSS; desclasificada en 2014).
 5. Experimentos del Ejército en Edgewood (desclasificados). Ojo: se parece al Proyecto SHAD; dejar pasar unas semanas.
 6. Formato lista: «3 documentos desclasificados que parecen inventados».
+7. Operación Cottage (Kiska, 1943): miles de soldados aliados invadieron una isla que los japoneses ya habían abandonado y hubo bajas por fuego amigo.
+8. La «guerra del fútbol» (Honduras y El Salvador, 1969) — CASO RARO, con cuidado: hubo miles de muertos.
+9. La lluvia de carne de Kentucky (1876) — CASO RARO de ciencia.
+10. La epidemia de risa de Tanganica (1962) — CASO RARO.
 (Ya hechos, no repetir: Cártel Phoebus 9-nov, chicas del radio 10-nov, alcohol de la Ley Seca 9-nov y 6-dic.)
 
 ## Vídeos semanales de YouTube
@@ -98,3 +104,4 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 - 5-dic: informe #3 enviado; Youssef sin responder desde el 16-nov (solo subió Nyos el 1-dic). Producción en 2 vídeos al día.
 - 9-dic: entorno reconstruido (motor recuperado del artefacto, modelos de voz desde GitHub). Producción del día: 2 vídeos.
 - 9-dic: calendario isla del ántrax (13:00) y Sínodo del Cadáver (21:30); 2 vídeos. Habakkuk (desclasificado de plan absurdo, sin bombas nucleares) retuvo 8,7 s: otra prueba de que los planes oficiales absurdos funcionan.
+- 10-dic: calendario Guerra del Cerdo (13:00) y Operación Washtub (21:30); 2 vídeos.

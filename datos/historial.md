@@ -63,7 +63,9 @@ ANTES DE ELEGIR TEMA: busca con grep por palabras clave y también en los nombre
 - 2026-12-09 · 02_papa-cadaver — En el año 897, un papa juzgó el cadáver de otro papa (Sínodo del Cadáver: Esteban VI y Formoso en Letrán; diácono; culpable; tres dedos; fosa común y Tíber; milagros; Esteban VI estrangulado en prisión; juicio anulado) — EXPEDIENTE 065 — estilo: fotos reales · CASO RARO
 - 2026-12-10 · 01_espias-alaska — EE. UU. preparó a pescadores de Alaska para espiar a los soviéticos (Operación Washtub, FBI y OSI, 1951-1959; pescadores, pilotos, tramperos y mineros como «stay-behind agents»; código STAGE; depósitos ocultos; nunca activada; desclasificada en 2014) — EXPEDIENTE 066 — estilo: fotos reales · desclasificado
 - 2026-12-10 · 02_guerra-cerdo — EE. UU. y Reino Unido casi van a la guerra por un cerdo (Guerra del Cerdo, isla de San Juan, 1859: Lyman Cutlar, Compañía de la Bahía de Hudson, 64 y luego 461 soldados con 14 cañones frente a 5 buques y 2.140 hombres; el almirante se niega; 12 años de ocupación conjunta; arbitraje del káiser en 1872; la única baja fue el cerdo) — EXPEDIENTE 067 — estilo: fotos reales · CASO RARO
-(Siguiente número: 068)
+- 2026-12-11 · 01_base-luna — El Ejército de EE. UU. planeó una base militar en la Luna (Proyecto Horizon, 1959: informe del ABMA, zonas elegidas, carga en enero de 1965, dos soldados en abril de 1965, 12 soldados a finales de 1966, 149 lanzamientos Saturn, 6.000 millones, soldados armados; nunca se hizo; desclasificado) — EXPEDIENTE 068 — estilo: fotos reales · desclasificado
+- 2026-12-11 · 02_isla-vacia — 34.000 soldados invadieron una isla vacía y hubo 92 muertos (Operación Cottage, Kiska, 15-8-1943; casi 100 buques; los japoneses se habían ido semanas antes; fuego amigo entre americanos y canadienses; minas y trampas; USS Abner Read, unos 70 marineros muertos; 92 muertos y más de 200 heridos) — EXPEDIENTE 069 — estilo: fotos reales · CASO RARO
+(Siguiente número: 070)
 
 ## Métricas conocidas (Buffer, canal tictacurioso6, a 5-dic)
 Nyos 765 (4,9 s), Gran Hedor 757 (7,2 s), John Snow 729 (6,5 s), Altaussee 713 (8,1 s), Sea-Spray 627 (8,9 s), Carambolo 291 (10,2 s), Ricardo III 256 (10,0 s), Atocha 225 (5,4 s), Dama de Elche 217 (8,9 s), Goldsboro 1. Las visualizaciones casi no cambian después de 3-4 días.
@@ -89,7 +91,7 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 4. [HECHO 10-dic, 066] Operación Washtub (FBI, Alaska, red de espías civiles por si invadía la URSS; desclasificada en 2014).
 5. Experimentos del Ejército en Edgewood (desclasificados). Ojo: se parece al Proyecto SHAD; dejar pasar unas semanas.
 6. Formato lista: «3 documentos desclasificados que parecen inventados».
-7. Operación Cottage (Kiska, 1943): miles de soldados aliados invadieron una isla que los japoneses ya habían abandonado y hubo bajas por fuego amigo.
+7. [HECHO 11-dic, 069] Operación Cottage (Kiska, 1943): miles de soldados aliados invadieron una isla que los japoneses ya habían abandonado y hubo bajas por fuego amigo.
 8. La «guerra del fútbol» (Honduras y El Salvador, 1969) — CASO RARO, con cuidado: hubo miles de muertos.
 9. La lluvia de carne de Kentucky (1876) — CASO RARO de ciencia.
 10. La epidemia de risa de Tanganica (1962) — CASO RARO.
@@ -105,3 +107,4 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 - 9-dic: entorno reconstruido (motor recuperado del artefacto, modelos de voz desde GitHub). Producción del día: 2 vídeos.
 - 9-dic: calendario isla del ántrax (13:00) y Sínodo del Cadáver (21:30); 2 vídeos. Habakkuk (desclasificado de plan absurdo, sin bombas nucleares) retuvo 8,7 s: otra prueba de que los planes oficiales absurdos funcionan.
 - 10-dic: calendario Guerra del Cerdo (13:00) y Operación Washtub (21:30); 2 vídeos.
+- 11-dic: calendario isla vacía de Kiska (13:00) y base militar en la Luna (21:30); 2 vídeos.

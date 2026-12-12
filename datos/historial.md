@@ -65,7 +65,9 @@ ANTES DE ELEGIR TEMA: busca con grep por palabras clave y también en los nombre
 - 2026-12-10 · 02_guerra-cerdo — EE. UU. y Reino Unido casi van a la guerra por un cerdo (Guerra del Cerdo, isla de San Juan, 1859: Lyman Cutlar, Compañía de la Bahía de Hudson, 64 y luego 461 soldados con 14 cañones frente a 5 buques y 2.140 hombres; el almirante se niega; 12 años de ocupación conjunta; arbitraje del káiser en 1872; la única baja fue el cerdo) — EXPEDIENTE 067 — estilo: fotos reales · CASO RARO
 - 2026-12-11 · 01_base-luna — El Ejército de EE. UU. planeó una base militar en la Luna (Proyecto Horizon, 1959: informe del ABMA, zonas elegidas, carga en enero de 1965, dos soldados en abril de 1965, 12 soldados a finales de 1966, 149 lanzamientos Saturn, 6.000 millones, soldados armados; nunca se hizo; desclasificado) — EXPEDIENTE 068 — estilo: fotos reales · desclasificado
 - 2026-12-11 · 02_isla-vacia — 34.000 soldados invadieron una isla vacía y hubo 92 muertos (Operación Cottage, Kiska, 15-8-1943; casi 100 buques; los japoneses se habían ido semanas antes; fuego amigo entre americanos y canadienses; minas y trampas; USS Abner Read, unos 70 marineros muertos; 92 muertos y más de 200 heridos) — EXPEDIENTE 069 — estilo: fotos reales · CASO RARO
-(Siguiente número: 070)
+- 2026-12-12 · 01_fotos-cielo — La CIA atrapaba en el aire las fotos de sus satélites espía (programa Corona/Discoverer, 1960-1972; cápsulas con paracaídas cazadas por C-119 sobre el Pacífico; primera captura el 19-8-1960 con el Discoverer 14, tras el derribo del U-2; desclasificado en 1995) — EXPEDIENTE 070 — estilo: fotos reales · desclasificado
+- 2026-12-12 · 02_comer-momias — Durante siglos, en Europa se comían momias egipcias como medicina («mumia»: error de traducción del betún; boticas desde el siglo XII hasta el XVIII; tumbas saqueadas; momias falsas; marrón momia; fiestas victorianas) — EXPEDIENTE 071 — estilo: fotos reales · CASO RARO
+(Siguiente número: 072)
 
 ## Métricas conocidas (Buffer, canal tictacurioso6, a 5-dic)
 Nyos 765 (4,9 s), Gran Hedor 757 (7,2 s), John Snow 729 (6,5 s), Altaussee 713 (8,1 s), Sea-Spray 627 (8,9 s), Carambolo 291 (10,2 s), Ricardo III 256 (10,0 s), Atocha 225 (5,4 s), Dama de Elche 217 (8,9 s), Goldsboro 1. Las visualizaciones casi no cambian después de 3-4 días.
@@ -108,3 +110,4 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 - 9-dic: calendario isla del ántrax (13:00) y Sínodo del Cadáver (21:30); 2 vídeos. Habakkuk (desclasificado de plan absurdo, sin bombas nucleares) retuvo 8,7 s: otra prueba de que los planes oficiales absurdos funcionan.
 - 10-dic: calendario Guerra del Cerdo (13:00) y Operación Washtub (21:30); 2 vídeos.
 - 11-dic: calendario isla vacía de Kiska (13:00) y base militar en la Luna (21:30); 2 vídeos.
+- 12-dic: calendario momias como medicina (13:00) y programa Corona (21:30); 2 vídeos.

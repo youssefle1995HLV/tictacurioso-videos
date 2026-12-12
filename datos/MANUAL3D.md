@@ -13,3 +13,4 @@ Copia en el repo tictacurioso-videos: datos/MANUAL3D.md.
 - Hashtags prohibidos: #conspiracion, #conspiraciones, #fyp, #parati, #viral, #reels. Sin preguntas, quiz ni «comenta» al final.
 - Fotos: solo dominio público, CC0, CC BY o CC BY-SA (nada ND ni NC), con créditos; sin personas famosas reconocibles; etiquetas honestas; sin logotipos de marcas.
 - Cada día se suben a datos/ del repo historial.md, reserva.md y este manual.
+- Buffer tarda varios días en mostrar las subidas manuales: no afirmar que Youssef no ha subido nada basándose solo en Buffer (informe #4).

@@ -85,6 +85,20 @@ OJO: Buffer tarda días en mostrar las subidas manuales (Habakkuk no aparecía e
 - Bombas nucleares: Goldsboro sigue en 1 visualización. Thule e Islero, al final de la reserva hasta tener otra prueba. No abrir temas nuevos de bombas nucleares.
 - Cuello de botella: la subida, no la producción. Orden recomendado para subir la reserva (uno al día a las 13:00): polvo de San Luis, mosquitos de Savannah, gato espía, Gran Smog, espías psíquicos, Halifax, Habakkuk, Ivy Bells; después los demás; Thule e Islero al final.
 
+## Aprendizajes semana 4 (informe #4, 12-dic-2026)
+Fuente: Buffer (métricas a 12-dic 00:36) y vidIQ (1 consulta de outliers de TikTok en español, 5 créditos; quedan 60).
+- Esta semana (5 a 12 de diciembre) Buffer no muestra ninguna subida nueva. Ojo con el retraso de Buffer: Habakkuk (4-dic) tardó cinco días en aparecer.
+- Habakkuk (subido el 4-dic a las 16:39): 663 visualizaciones, 8,7 s de retención y 1,36 % de interacción, de los mejores del canal. Se estanca a los 3-4 días, como todos. Confirma que un «plan oficial absurdo» funciona en alcance y en retención, también a media tarde.
+- Acumulado al 12-dic: Nyos 845 (4,8 s), Gran Hedor 757, John Snow 729, Altaussee 713, Habakkuk 663 (8,7 s), Sea-Spray 627 (8,1 s), Carambolo 291, Ricardo III 256, Atocha 227, Dama de Elche 217 y Goldsboro 1.
+- La regla de la semana 3 (la primera foto enseña el peligro) se aplica desde el 5-dic, pero ninguno de esos vídeos se ha subido todavía: no se puede medir.
+- Bombas nucleares: sin datos nuevos.
+- vidIQ (TikTok en español, últimos 14 días): crecen los documentales con archivo y voz en off sobre la CIA y operaciones reales. Los mejores: el golpe de Guatemala de 1954 y la United Fruit (68 veces la mediana de su autor), el avión de Barry Seal e Irán-Contra (61x) y las cartas cifradas descifradas (62x). Lo paranormal y los extraterrestres también crecen, pero no encajan con la regla de hechos demostrados.
+- Reserva sin subir: unos 28 vídeos (desde el 26-nov, sin contar Nyos y Habakkuk).
+Cambios:
+1. Se mantiene la línea de «autoridad o plan oficial absurdo» (Guerra del Cerdo, Kiska, Corona, Horizon…).
+2. A la cola: la CIA y la United Fruit Company en Guatemala (1954), con documentos desclasificados, contado de forma neutral (además conecta con el mundo de la fruta de Youssef).
+3. Horas: sin cambios (13:00 y 21:30); una subida a las 16:39 también funcionó, pero un solo dato no basta.
+
 ## Cola de temas prioritarios (corregida el 9-dic) — verificar siempre con ≥2 fuentes y comprobar que no esté hecho
 Criterio: actuaciones oficiales absurdas sobre la propia población o planes oficiales absurdos; la primera foto enseña el peligro; nada de bombas nucleares de momento.
 1. [HECHO 9-dic, 064] Isla Gruinard y el ántrax (Reino Unido, 1942-1990; película desclasificada en 1997).
@@ -97,6 +111,8 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 8. La «guerra del fútbol» (Honduras y El Salvador, 1969) — CASO RARO, con cuidado: hubo miles de muertos.
 9. La lluvia de carne de Kentucky (1876) — CASO RARO de ciencia.
 10. La epidemia de risa de Tanganica (1962) — CASO RARO.
+11. [PRIORIDAD] La CIA y la United Fruit en Guatemala (1954, operación PBSuccess; documentos desclasificados). Neutral, sin fotos de personas famosas.
+12. Cartas cifradas históricas descifradas hace poco (verificar con ≥2 fuentes serias).
 (Ya hechos, no repetir: Cártel Phoebus 9-nov, chicas del radio 10-nov, alcohol de la Ley Seca 9-nov y 6-dic.)
 
 ## Vídeos semanales de YouTube

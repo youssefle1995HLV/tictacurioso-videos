@@ -121,6 +121,7 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 - Semanal #1: Palomares, murciélagos incendiarios, Ejército Fantasma, Camp Century, Anticitera, Voynich.
 - Semanal #2 (29-nov): Sea-Spray, Gran Hedor, Altaussee, Ricardo III, Carambolo, Dama de Elche.
 - Semanal #3 (6-dic): mosquitos de Savannah, alcohol de la Ley Seca, polvo sobre San Luis, Gran Smog, Proyecto SHAD, lago Nyos. Miniatura «ESTO PASÓ DE VERDAD».
+- Semanal #4 (13-dic, 6:07): portaaviones de hielo (Habakkuk, 056), isla vacía de Kiska (069), isla del ántrax (064), cable espía Ivy Bells (058), fotos cazadas en el aire Corona (070), base militar en la Luna Horizon (068). Tema común: planes militares reales. Miniatura «PLANES MILITARES REALES» sobre ilustración del Proyecto Horizon.
 
 ## Notas diarias
 - 5-dic: informe #3 enviado; Youssef sin responder desde el 16-nov (solo subió Nyos el 1-dic). Producción en 2 vídeos al día.

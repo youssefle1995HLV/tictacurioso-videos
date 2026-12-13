@@ -67,7 +67,9 @@ ANTES DE ELEGIR TEMA: busca con grep por palabras clave y también en los nombre
 - 2026-12-11 · 02_isla-vacia — 34.000 soldados invadieron una isla vacía y hubo 92 muertos (Operación Cottage, Kiska, 15-8-1943; casi 100 buques; los japoneses se habían ido semanas antes; fuego amigo entre americanos y canadienses; minas y trampas; USS Abner Read, unos 70 marineros muertos; 92 muertos y más de 200 heridos) — EXPEDIENTE 069 — estilo: fotos reales · CASO RARO
 - 2026-12-12 · 01_fotos-cielo — La CIA atrapaba en el aire las fotos de sus satélites espía (programa Corona/Discoverer, 1960-1972; cápsulas con paracaídas cazadas por C-119 sobre el Pacífico; primera captura el 19-8-1960 con el Discoverer 14, tras el derribo del U-2; desclasificado en 1995) — EXPEDIENTE 070 — estilo: fotos reales · desclasificado
 - 2026-12-12 · 02_comer-momias — Durante siglos, en Europa se comían momias egipcias como medicina («mumia»: error de traducción del betún; boticas desde el siglo XII hasta el XVIII; tumbas saqueadas; momias falsas; marrón momia; fiestas victorianas) — EXPEDIENTE 071 — estilo: fotos reales · CASO RARO
-(Siguiente número: 072)
+- 2026-12-13 · 01_cia-guatemala — En 1954, la CIA derrocó al presidente elegido de Guatemala (Decreto 900 y United Fruit; hermanos Dulles; PBSuccess; ejército de exiliados desde Honduras; radio «La Voz de la Liberación»; dimisión 27-jun; PBHistory sin pruebas soviéticas; desclasificado 1997) — EXPEDIENTE 072 — estilo: fotos reales · DESCLASIFICADO
+- 2026-12-13 · 02_sol-telegrafos — En 1859, el Sol hizo saltar chispas en los telégrafos (evento Carrington: primera erupción solar vista; chispas, descargas y papel ardiendo; Boston–Portland sin baterías; mineros de las Rocosas desayunando de madrugada; leer de noche) — EXPEDIENTE 073 — estilo: fotos reales · CASO RARO
+(Siguiente número: 074)
 
 ## Métricas conocidas (Buffer, canal tictacurioso6, a 5-dic)
 Nyos 765 (4,9 s), Gran Hedor 757 (7,2 s), John Snow 729 (6,5 s), Altaussee 713 (8,1 s), Sea-Spray 627 (8,9 s), Carambolo 291 (10,2 s), Ricardo III 256 (10,0 s), Atocha 225 (5,4 s), Dama de Elche 217 (8,9 s), Goldsboro 1. Las visualizaciones casi no cambian después de 3-4 días.
@@ -111,7 +113,7 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 8. La «guerra del fútbol» (Honduras y El Salvador, 1969) — CASO RARO, con cuidado: hubo miles de muertos.
 9. La lluvia de carne de Kentucky (1876) — CASO RARO de ciencia.
 10. La epidemia de risa de Tanganica (1962) — CASO RARO.
-11. [PRIORIDAD] La CIA y la United Fruit en Guatemala (1954, operación PBSuccess; documentos desclasificados). Neutral, sin fotos de personas famosas.
+11. HECHO (13-dic, 072) La CIA y la United Fruit en Guatemala (1954, operación PBSuccess; documentos desclasificados). Neutral, sin fotos de personas famosas.
 12. Cartas cifradas históricas descifradas hace poco (verificar con ≥2 fuentes serias).
 (Ya hechos, no repetir: Cártel Phoebus 9-nov, chicas del radio 10-nov, alcohol de la Ley Seca 9-nov y 6-dic.)
 
@@ -127,3 +129,4 @@ Criterio: actuaciones oficiales absurdas sobre la propia población o planes ofi
 - 10-dic: calendario Guerra del Cerdo (13:00) y Operación Washtub (21:30); 2 vídeos.
 - 11-dic: calendario isla vacía de Kiska (13:00) y base militar en la Luna (21:30); 2 vídeos.
 - 12-dic: calendario momias como medicina (13:00) y programa Corona (21:30); 2 vídeos.
+- 13-dic: calendario CIA en Guatemala (13:00) y tormenta solar de Carrington (21:30); 2 vídeos. Descartado London Beer Flood por falta de fotos libres (queda en reserva como idea).

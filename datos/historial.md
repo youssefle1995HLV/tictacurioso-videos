@@ -101,6 +101,16 @@ Cambios:
 2. A la cola: la CIA y la United Fruit Company en Guatemala (1954), con documentos desclasificados, contado de forma neutral (además conecta con el mundo de la fruta de Youssef).
 3. Horas: sin cambios (13:00 y 21:30); una subida a las 16:39 también funcionó, pero un solo dato no basta.
 
+## Aprendizajes semana 5 (informe #5, 19-dic-2026)
+Fuente: Buffer (métricas a 19-dic). vidIQ no se usó: la producción está en pausa desde el 13-dic por orden de Youssef y no merecía gastar créditos (quedan unos 60).
+- PAUSA: el 13-dic Youssef pidió parar la creación de vídeos hasta nuevo aviso. Las producciones diarias del 14 al 20-dic y el semanal #5 están desactivadas. No reanudar sin que él lo diga.
+- Subidas nuevas: ninguna en Buffer desde Habakkuk (4-dic). Con 15 días de margen, el retraso de Buffer ya no lo explica: lo más probable es que no se haya subido nada del 5 al 19-dic. Reserva sin subir: unos 32 vídeos.
+- Acumulado (últimas 20 subidas): 9.540 visualizaciones. Top: Nyos 914 (sigue creciendo despacio, 4,75 s), Gran Hedor 760, Palomares 757, Ejército Fantasma 740 (9,9 s), John Snow 730, murciélagos 722, Altaussee 717, Camp Century 688, Habakkuk 663 (8,0 s), Sea-Spray 627 (8,1 s).
+- Retención: los que mejor retienen son los de arqueología y engaños militares (Carambolo 10,1 s, Ejército Fantasma 9,9 s, Ricardo III 9,9 s); los de peor retención, los ganchos con cifras de muertos o paisajes tranquilos (Nyos 4,8 s, Camp Century 4,8 s, emús 4,6 s).
+- Bombas nucleares: Palomares (757) y Camp Century (688) se distribuyeron bien; solo Goldsboro (1) se quedó parado, y era el único con #nuclear. Hipótesis: el hashtag #nuclear, no el tema. Añadido #nuclear a los prohibidos en MANUAL3D.
+- Las semanas 3 y 4 (primera foto con el peligro, línea de planes oficiales absurdos) no se pueden medir: no hay subidas nuevas.
+Cambios: solo el de #nuclear. Horas y retención sin cambios hasta que haya datos nuevos.
+
 ## Cola de temas prioritarios (corregida el 9-dic) — verificar siempre con ≥2 fuentes y comprobar que no esté hecho
 Criterio: actuaciones oficiales absurdas sobre la propia población o planes oficiales absurdos; la primera foto enseña el peligro; nada de bombas nucleares de momento.
 1. [HECHO 9-dic, 064] Isla Gruinard y el ántrax (Reino Unido, 1942-1990; película desclasificada en 1997).

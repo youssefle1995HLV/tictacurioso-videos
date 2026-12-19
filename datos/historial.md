@@ -104,7 +104,7 @@ Cambios:
 ## Aprendizajes semana 5 (informe #5, 19-dic-2026)
 Fuente: Buffer (métricas a 19-dic). vidIQ no se usó: la producción está en pausa desde el 13-dic por orden de Youssef y no merecía gastar créditos (quedan unos 60).
 - PAUSA: el 13-dic Youssef pidió parar la creación de vídeos hasta nuevo aviso. Las producciones diarias del 14 al 20-dic y el semanal #5 están desactivadas. No reanudar sin que él lo diga.
-- Subidas nuevas: ninguna en Buffer desde Habakkuk (4-dic). Con 15 días de margen, el retraso de Buffer ya no lo explica: lo más probable es que no se haya subido nada del 5 al 19-dic. Reserva sin subir: unos 32 vídeos.
+- Subidas nuevas: ninguna en Buffer desde Habakkuk (4-dic). Con 15 días de margen, el retraso de Buffer ya no lo explica: lo más probable es que no se haya subido nada del 5 al 19-dic. Reserva sin subir: unos 30 vídeos (28 a 12-dic + 2 del 13-dic).
 - Acumulado (últimas 20 subidas): 9.540 visualizaciones. Top: Nyos 914 (sigue creciendo despacio, 4,75 s), Gran Hedor 760, Palomares 757, Ejército Fantasma 740 (9,9 s), John Snow 730, murciélagos 722, Altaussee 717, Camp Century 688, Habakkuk 663 (8,0 s), Sea-Spray 627 (8,1 s).
 - Retención: los que mejor retienen son los de arqueología y engaños militares (Carambolo 10,1 s, Ejército Fantasma 9,9 s, Ricardo III 9,9 s); los de peor retención, los ganchos con cifras de muertos o paisajes tranquilos (Nyos 4,8 s, Camp Century 4,8 s, emús 4,6 s).
 - Bombas nucleares: Palomares (757) y Camp Century (688) se distribuyeron bien; solo Goldsboro (1) se quedó parado, y era el único con #nuclear. Hipótesis: el hashtag #nuclear, no el tema. Añadido #nuclear a los prohibidos en MANUAL3D.

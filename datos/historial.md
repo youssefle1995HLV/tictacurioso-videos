@@ -111,6 +111,14 @@ Fuente: Buffer (métricas a 19-dic). vidIQ no se usó: la producción está en p
 - Las semanas 3 y 4 (primera foto con el peligro, línea de planes oficiales absurdos) no se pueden medir: no hay subidas nuevas.
 Cambios: solo el de #nuclear. Horas y retención sin cambios hasta que haya datos nuevos.
 
+## Aprendizajes semana 6 (informe #6, 26-dic-2026)
+Fuente: Buffer (métricas a 23-26-dic). vidIQ no se usó: la producción sigue en pausa.
+- Sigue la PAUSA de producción (desde el 13-dic). Youssef no ha respondido desde el 13-dic.
+- Subidas nuevas: ninguna en Buffer. La última sigue siendo Habakkuk (4-dic): tres semanas sin subidas.
+- Últimas 20 subidas: 9.589 visualizaciones (+49 en la semana). Nyos 951 (+37; 4,7 s), Gran Hedor 762, Palomares 758, Ejército Fantasma 740, John Snow 731, murciélagos 724. Los vídeos viejos ya casi no crecen.
+- Hipótesis del #nuclear: sin poder comprobarla (no hay subidas nuevas).
+Cambios: ninguno. Sin datos nuevos no se tocan horas, ganchos ni reglas.
+
 ## Cola de temas prioritarios (corregida el 9-dic) — verificar siempre con ≥2 fuentes y comprobar que no esté hecho
 Criterio: actuaciones oficiales absurdas sobre la propia población o planes oficiales absurdos; la primera foto enseña el peligro; nada de bombas nucleares de momento.
 1. [HECHO 9-dic, 064] Isla Gruinard y el ántrax (Reino Unido, 1942-1990; película desclasificada en 1997).
